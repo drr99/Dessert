@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="ani.css" />
+    <title>애니메이션 정리</title>
+  </head>
+  <body>
+    <header><h1>CSS 애니메이션 정리</h1></header>
+    <main>
+      <section class="box">
+        <iframe src="모음/02transition.html" frameborder="0"></iframe>
+        <a href="모음/02transition.html" target="_blank">
+          #graph:hover .bar:nth-child(1) { background-color: red; width: 100px;
+          } <br />
+          #graph:hover .bar:nth-child(2) { background-color: orange; width:
+          200px; }<br />
+          #graph:hover .bar:nth-child(3) { background-color: yellow; width:
+          300px; }<br />
+          #graph:hover .bar:nth-child(4) { background-color: green; width:
+          400px; }<br />
+          #graph:hover .bar:nth-child(5) { background-color: skyblue; width:
+          500px; }<br />
+          #graph:hover .bar:nth-child(6) { background-color: navy; width: 600px;
+          }
+        </a>
+      </section>
+      <section class="box">
+        <iframe src="모음/03transition.html" frameborder="0"></iframe>
+        <a href="모음/03transition.html" target="_blank">
+          .bar:nth-child(1) { transition-timing-function: linear; } <br />
+          .bar:nth-child(2) { transition-timing-function: ease; }<br />
+          .bar:nth-child(3) { transition-timing-function: ease-in; }<br />
+          .bar:nth-child(4) { transition-timing-function: ease-in-out; }<br />
+          .bar:nth-child(5) { transition-timing-function: ease-out; }<br />
+          .bar:nth-child(6) { transition-timing-function: cubic-bezier(0, 1.7,
+          0.32, 0.64); }
+        </a>
+      </section>
+      <section class="box">
+        <iframe src="모음/06animation.html" frameborder="0"></iframe>
+        <a href="모음/06animation.html" target="_blank">
+          div { <br />
+          position: absolute; <br />
+          animation-name: ani;<br />
+          animation-duration: 3s;<br />
+          animation-delay: 1s;<br />
+          animation-iteration-count: infinite; /*무한반복*/<br />
+          animation-direction: alternate; /*핑퐁*/<br />
+          /* animation-fill-mode: forwards; */ /*애니메이션이 끝나고 마지막 상태
+          유지*/<br />
+          animation-timing-function: ease;}<br />
+          <br />
+          @keyframes ani <br />{ 0% { background-color: red;<br />
+          left: 0; top: 0; <br />transform: rotate(0) scale(1, 1); }<br /><br />
+          25% { left: 300px; top: 600px; }<br /><br />
+          50% { background-color: rgb(4, 184, 255);<br />
+
+          left: 600px; top: 0; }<br /><br />
+          75% { left: 900px; top: 800px; }<br /><br />
+          100% { background-color: greenyellow;<br />
+          left: 1200px; top: 0px;<br />
+          transform: rotate(720deg) scale(2, 2); } }
+        </a>
+      </section>
+      <section class="box">
+        <iframe src="모음/08animation.html" frameborder="0"></iframe>
+        <a href="모음/08animation.html" target="_blank">
+          .box {<br />
+          animation-name: box;<br />
+          animation-duration: 7s;<br />
+          animation-iteration-count: infinite; }<br />
+          .box:hover {<br />
+          animation-play-state: paused;<br />
+          /* ㄴ 마우스를 대면 멈춤 */ }<br />
+          <br />
+          @keyframes box {<br />
+          0% { /* left: 0; top: 0; ◀ 이런식으로도 표현 가능*/<br />
+          background: red;<br />
+          transform: translate(0, 0) rotate(0); }<br /><br />
+          25% { background: rgb(0, 255, 149);<br />
+          transform: translate(500px, 0) rotate(90deg); }<br /><br />
+          50% { background: rgb(132, 0, 255);<br />
+          transform: translate(500px, 500px) rotate(180deg); }<br /><br />
+          75% { background: rgb(255, 0, 170);<br />
+          transform: translate(0, 500px) rotate(270deg); }<br /><br />
+          100% { background: rgb(208, 255, 0);<br />
+          transform: translate(0, 0) rotate(360deg); }
+        </a>
+      </section>
+      <section class="box">
+        <iframe src="모음/09transform.html" frameborder="0"></iframe>
+        <a href="모음/09transform.html" target="_blank">
+          img { <br />
+          display: block;<br />
+          border: 10px solid pink;<br />
+          margin: 150px auto;<br />
+          transition: all 1s; }<br /><br />
+          img:hover {<br />
+          border: 10px solid green;<br />
+          border-radius: 100px;<br />
+          transform-origin: 50% top;<br />
+          transform: scale(1.5, 1.5); }
+        </a>
+      </section>
+      <section class="box">
+        <iframe src="모음/10trasform.html" frameborder="0"></iframe>
+        <a href="모음/10trasform.html" target="_blank">
+          .box {<br />
+          background-position: center;<br />
+          transition: background-size 1s cubic-bezier(0.81, -0.36, 0.39,
+          1.79);<br />
+          <br />
+          .box:hover {<br />
+          background-size: 130%;<br />
+          <br />
+          .box2 {<br />
+          overflow: hidden;<br />
+          <br />
+          img {<br />
+          transform: scale(1.5) translateX(-20px);<br />
+          transition: transform 1s; }<br /><br />
+          .box2 img:hover {<br />
+          transform: scale(1.5) translateX(80px);
+        </a>
+      </section>
+      <section class="box">
+        <iframe src="모음/12bar_ani.html" frameborder="0"></iframe>
+        <a href="모음/12bar_ani.html" target="_blank">
+          .bar { <br />
+          position: absolute;<br />
+          left: 0; top: 0; right: 0; bottom: 0;<br />
+          margin: auto;<br />
+          /* 상하좌우 가운데 위치하기 */<br />
+          <br />
+          animation-name: bar;<br />
+          animation-duration: 2s;<br />
+          animation-iteration-count: infinite;<br />
+          animation-timing-function: ease-in-out; }<br />
+          <br />
+          @keyframes bar {<br />
+          0% { height: 0;<br />
+          transform: rotate(0); }<br /><br />
+          25% { height: 400px;<br />
+          transform: rotate(0); }<br /><br />
+          50% { height: 400px;<br />
+          transform: rotate(180deg); }<br /><br />
+          100% { height: 0;<br />
+          transform: rotate(180deg); }
+        </a>
+      </section>
+      <section class="box">
+        <iframe src="모음/13dot_ani.html" frameborder="0"></iframe>
+        <a href="모음/13dot_ani.html" target="_blank">
+          .loading { <br>
+        position: absolute;<br>
+        left: 50%;<br>
+        top: 50%;<br>
+        animation: loading 1s ease-in-out 100;
+      }<br><br>
+      .loading2 {<br>
+        position: absolute;<br>
+        left: 30%;<br>
+        top: 30%;<br>
+        animation: loading 1s ease-in-out 100;
+      }<br><br>
+      .loading3 {<br>
+        position: absolute;<br>
+        left: 70%;<br>
+        top: 70%;<br>
+        animation: loading 1s ease-in-out 100;
+      }<br>
+<br>
+      @keyframes loading {<br>
+        0% {          transform: rotate(0);        }<br>
+        100% {          transform: rotate(360deg);        }<br>
+
+    </style>
+  </head>
+  <body>
+    <div class="loading">
+      <div class="circle1"></div>
+      <div class="circle2"></div>
+    </div>
+    <div class="loading2">
+      <div class="circle1"></div>
+      <div class="circle2"></div>
+    </div>
+    <div class="loading3">
+      <div class="circle1"></div>
+      <div class="circle2"></div>
+    </div>
+        </a>
+      </section>
+      <section class="box">
+        <iframe src="모음/14wave_ani.html" frameborder="0"></iframe>
+        <a href="모음/14wave_ani.html" target="_blank">
+      .circle {<br>
+        transform-origin: center top;<br>
+        animation: spin(키프레임) 1s linear infinite;      }<br>
+<br>
+      .row:nth-child(1) .circle {
+        animation-delay: 100ms;
+      }<br>
+      .row:nth-child(2) .circle {
+        animation-delay: 200ms;
+      }<br>
+      .row:nth-child(3) .circle {
+        animation-delay: 300ms;
+      }<br>
+      계속 이어서 ... 12줄까지<br>
+     <br>
+      @keyframes spin {<br>
+        0% {          transform: rotate(0) scale(1);        }<br>
+        50% {          transform: rotate(180deg) scale(0.2);        }<br>
+        100% {          transform: rotate(360deg) scale(1);        }
+      <br>
+        </a>
+      </section>
+      <section class="box">
+        <iframe src="모음/15tail_ani.html" frameborder="0"></iframe>
+        <a href="모음/15tail_ani.html" target="_blank">
+      .circle { <br>
+        position: absolute;<br>
+        animation: movex 1s ease-in-out alternate infinite;      }<br>
+        <br>
+      .circle > div {<br>
+        width: 50px;<br>
+        height: 50px;<br>
+        animation: movey 1s linear infinite;
+      }<br><br>
+      .circle:nth-child(2) > div {<br>
+        width: 40px;<br>
+        height: 40px;<br>
+        opacity: 0.8;      }<br>
+<br>
+      .circle:nth-child(3) > div {<br>
+        width: 30px;<br>
+        height: 30px;<br>
+        opacity: 0.6;      }<br>
+<br>
+      .circle:nth-child(4) > div {<br>
+        width: 20px;<br>
+        height: 20px;<br>
+        opacity: 0.4;      }<br>
+<br>
+      .circle:nth-child(5) > div {<br>
+        width: 10px;<br>
+        height: 10px;<br>
+        opacity: 0.2;      }<br>
+<br>
+      @keyframes movex {<br>
+        0% {          transform: translate(-100px, 0);        }<br>
+        100% {          transform: translate(100px, 0);        }<br>
+<br>
+      @keyframes movey {<br>
+        0% {          transform: translate(0, 0);        }<br>
+        25% {          transform: translate(0, -100px);        }<br>
+        50% {          transform: translate(0, 0);        }<br>
+        75% {          transform: translate(0, 100px);        }<br>
+        100% {          transform: translate(0, 0);        }<br>
+    <br>
+      /* 하나씩 늦게 시작하기 */<br>
+      .circle:nth-child(2),<br>
+      .circle:nth-child(2) > div {<br>
+        animation-delay: 0.1s;
+      }<br><br>
+      .circle:nth-child(3),<br>
+      .circle:nth-child(3) > div {<br>
+        animation-delay: 0.2s;<br>
+      }<br><br>
+      .circle:nth-child(4),<br>
+      .circle:nth-child(4) > div {<br>
+        animation-delay: 0.3s;<br>
+      }<br><br>
+      .circle:nth-child(5),<br>
+      .circle:nth-child(5) > div {<br>
+        animation-delay: 0.4s;
+      }
+        </a>
+      </section>
+      <section class="box">
+        <iframe src="모음/17-3d_ani.html" frameborder="0"></iframe>
+        <a href="모음/17-3d_ani.html" target="_blank">
+           .world { <br>
+        perspective: 500px;      }<br>
+<br>
+      .card {<br>
+        width: 100px;        height: 150px;<br>
+        position: relative;<br>
+        transition: transform 1s;<br>
+<br>
+        transform-style: preserve-3d;<br>
+        /* 3D 적용된다는 것을 선언 또는 자식한테 관통한다 */     <br> }
+<br>
+      .card_side {<br>
+        position: absolute;<br>
+        top: 0;
+        left: 0;<br>
+        backface-visibility: hidden;      }<br>
+<br>
+      .front {<br>
+        background-color: red;<br>
+        z-index: 1;      }<br>
+<br>
+      .back {<br>
+        background-color: blue;<br>
+        transform: rotateY(180deg);      }<br>
+<br>
+      .world:hover .card {<br>
+        transform: rotateY(180deg);      }
+        </a>
+      </section>
+      <section class="box">
+        <iframe src="모음/18cube.html" frameborder="0"></iframe>
+        <a href="모음/18cube.html" target="_blank">
+     body {<br>
+        perspective: 1000px;<br>
+        /* 3d를 만들때 원근점 */      }<br>
+<br>
+      .cube {<br>
+        width: 100px;        height: 100px;<br>
+        position: relative;<br>
+        transform-style: preserve-3d;<br>
+        transform-origin: center;<br>
+        animation: cube 5s linear infinite;      }<br>
+        <br>
+      @keyframes cube {<br>
+        0% {          transform: rotateX(0) rotateY(0) rotateZ(0);        }<br>
+          100% {          transform: rotateX(360deg) rotateY(360deg) rotateZ(360deg);        }}
+<br><br>
+      .cube div {<br>
+        opacity: 0.7;<br>
+        position: absolute;<br>
+        top: 0;        left: 0;      }<br>
+<br>
+      .cube div:nth-child(1) {<br>
+        background-color: red;<br>
+        transform-origin: right center;<br>
+        transform: translateX(-100px) translateZ(50px) rotateY(-90deg);      }<br>
+<br>
+      .cube div:nth-child(2) {<br>
+        background-color: orange;<br>
+        transform-origin: left center;<br>
+        transform: translateX(100px) translateZ(50px) rotateY(90deg);
+      }<br><br>
+      .cube div:nth-child(3) {<br>
+        background-color: green;<br>
+        transform-origin: center bottom;<br>
+        transform: translateY(-100px) translateZ(50px) rotateX(90deg);
+      }<br><br>
+      .cube div:nth-child(4) {<br>
+        background-color: navy;<br>
+        transform-origin: center top;<br>
+        transform: translateY(100px) translateZ(50px) rotateX(-90deg);
+      }<br><br>
+      .cube div:nth-child(5) {<br>
+        background-color: purple;<br>
+        transform: translateZ(50px);
+      }<br><br>
+      .cube div:nth-child(6) {<br>
+        background-color: hotpink;<br>
+        transform: translateZ(-50px) rotateY(-180deg);
+      }
+        </a>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      .box_line {
+        width: 500px;
+        height: 500px;
+        border: 1px solid #000;
+        position: absolute;
+        top: 50px;
+        left: 50px;
+        z-index: -1;
+      }
+      .box {
+        width: 100px;
+        height: 100px;
+        background-color: red;
+        /* position: absolute; */
+
+        /* z-index: 10; */
+        animation-name: box;
+        animation-duration: 7s;
+        animation-iteration-count: infinite;
+      }
+      .box:hover {
+        animation-play-state: paused;
+        /* ㄴ 마우스를 대면 멈춤 */
+      }
+
+      @keyframes box {
+        0% {
+          /* left: 0; top: 0; ◀ 이런식으로도 표현 가능*/
+          background: red;
+          transform: translate(0, 0) rotate(0);
+        }
+        25% {
+          background: rgb(0, 255, 149);
+          transform: translate(500px, 0) rotate(90deg);
+        }
+        50% {
+          background: rgb(132, 0, 255);
+          transform: translate(500px, 500px) rotate(180deg);
+        }
+        75% {
+          background: rgb(255, 0, 170);
+          transform: translate(0, 500px) rotate(270deg);
+        }
+        100% {
+          background: rgb(208, 255, 0);
+          transform: translate(0, 0) rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">GO!</div>
+    <div class="box_line"></div>
+  </body>
+</html>
